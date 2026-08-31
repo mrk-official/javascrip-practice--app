@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Practice Apps - Rehan</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Rehan<span>.</span></h1>
+        </div>
+    </header>
+    
+    <!-- Main Section -->
+    <main class="container">
+        <section class="hero">
+            <h2>JavaScript Practice Apps</h2>
+            <p>Collection of interactive UI widgets including form validators, dynamic dark mode toggle, and DOM tasks.</p>
+        </section>
+        
+        <!-- Apps Grid -->
+        <section class="apps-grid">
+            
+            <!-- App 1: Form Validator -->
+            <div class="app-card">
+                <h3>Form Validator</h3>
+                <form id="form-validator">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Enter Name">
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="email" placeholder="Enter Email">
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="password" placeholder="Enter Password">
+                        <small class="error"></small>
+                    </div>
+                    <button type="submit" class="btn">Submit</button>
+                    <p id="form-success" class="success"></p>
+                </form>
+            </div>
+            
+            <!-- App 2: Dark Mode Toggle + Counter -->
+            <div class="app-card">
+                <h3>Dark Mode + Counter</h3>
+                <button id="theme-toggle" class="btn">Toggle Dark/Light Mode</button>
+                <div class="counter-box">
+                    <h4>Counter: <span id="count">0</span></h4>
+                    <div class="counter-btns">
+                        <button id="decrement" class="btn btn-small">-</button>
+                        <button id="reset" class="btn btn-small">Reset</button>
+                        <button id="increment" class="btn btn-small">+</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- App 3: Todo List -->
+            <div class="app-card">
+                <h3>Todo List</h3>
+                <div class="todo-input">
+                    <input type="text" id="todo-input" placeholder="Add new task...">
+                    <button id="add-todo" class="btn">Add</button>
+                </div>
+                <p>Total Tasks: <span id="task-count">0</span></p>
+                <ul id="todo-list"></ul>
+            </div>
+            
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>

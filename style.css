@@ -1,0 +1,106 @@
+/* ====== GLOBAL ====== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --bg: #0A1128;
+    --card-bg: #1A2A4A;
+    --accent: #00BFFF;
+    --text: #FFFFFF;
+    --muted: #A0AEC0;
+    --error: #FF4D4D;
+    --success: #4CAF50;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+body.light-mode {
+    --bg: #F0F4F8;
+    --card-bg: #FFFFFF;
+    --text: #0A1128;
+    --muted: #4A5568;
+}
+
+.container { width: 90%; max-width: 1200px; margin: 0 auto; }
+
+/* ====== HEADER ====== */
+.navbar { background: var(--card-bg); padding: 20px 0; }
+.logo { font-size: 28px; font-weight: 700; }
+.logo span { color: var(--accent); }
+
+/* ====== HERO ====== */
+.hero { text-align: center; padding: 60px 20px; }
+.hero h2 { font-size: 36px; margin-bottom: 10px; }
+.hero p { color: var(--muted); font-size: 16px; }
+
+/* ====== APPS GRID ====== */
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-bottom: 60px;
+}
+
+.app-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.3s;
+}
+.app-card:hover { transform: translateY(-5px); }
+.app-card h3 { margin-bottom: 20px; color: var(--accent); }
+
+/* ====== BUTTONS & INPUTS ====== */
+.btn {
+    background: var(--accent);
+    color: #0A1128;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+.btn:hover { opacity: 0.8; transform: translateY(-2px); }
+.btn-small { width: auto; padding: 8px 16px; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: var(--bg);
+    border: 1px solid #2A3A5A;
+    border-radius: 8px;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+input:focus { outline: 2px solid var(--accent); }
+
+/* ====== APP 1: FORM ====== */
+.form-group { margin-bottom: 15px; }
+.error { color: var(--error); font-size: 12px; }
+.success { color: var(--success); margin-top: 10px; font-weight: 600; }
+
+/* ====== APP 2: COUNTER ====== */
+.counter-box { text-align: center; margin-top: 20px; }
+.counter-box h4 { font-size: 24px; margin-bottom: 15px; }
+.counter-btns { display: flex; gap: 10px; justify-content: center; }
+
+/* ====== APP 3: TODO ====== */
+.todo-input { display: flex; gap: 10px; margin-bottom: 15px; }
+.todo-input input { flex: 1; }
+#todo-list { list-style: none; }
+.todo-item {
+    display: flex; align-items: center; justify-content: space-between;
+    background: var(--bg); padding: 10px; border-radius: 8px; margin-bottom: 10px;
+}
+.todo-item.completed span { text-decoration: line-through; color: var(--muted); }
+.delete-btn { background: var(--error); color: white; border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 1024px) {.apps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) {.apps-grid { grid-template-columns: 1fr; }.todo-input { flex-direction: column; } }
